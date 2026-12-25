@@ -1,8 +1,10 @@
 # universal-screen-mapper
 
-an offline web tool designed to map out physical screen cracks, dead pixels, and matrix defects. trace damage paths on an html5 canvas, scale those coordinates to match any real screen resolution, and export the resulting vector outline as json or csv.
+a web tool for mapping screen cracks, dead pixels and matrix defects. trace the damage on a canvas, get the outline in the real pixels of your screen, export it as json or csv.
 
-live tool: https://waydef.github.io/universal-screen-mapper/
+open it: https://waydef.github.io/universal-screen-mapper/ (the interface is in russian)
+
+![a traced crack in the corner of a 1920x1080 screen](docs/screenshot.webp)
 
 ## features
 
@@ -20,4 +22,4 @@ the coordinate helpers have a small node test: `node --test test/`.
 
 ## кратко на русском
 
-офлайн-инструмент на чистом canvas и ванильном js для оцифровки трещин экрана, битых пикселей и дефектов матриц. позволяет размечать повреждения, масштабировать координаты под реальное разрешение экрана и экспортировать контур в json или csv. страница доступна по адресу https://waydef.github.io/universal-screen-mapper/
+веб-инструмент для разметки трещин, битых пикселей и дефектов матрицы. обводишь повреждение мышкой, получаешь контур в реальных пикселях своего экрана и сохраняешь его в json или csv. работает без установки и без интернета, если скачать страницу.
