@@ -12,14 +12,14 @@ open it: https://waydef.github.io/universal-screen-mapper/ (the interface is in 
 - 1:1 coordinate mapping: translates canvas clicks to actual screen pixels, keeping coordinates accurate regardless of browser window size. full screen mode reads the real matrix size (css size times `devicePixelRatio`) and gives your chosen resolution back when you leave it. changing the resolution moves the points you already placed.
 - snap to close: closes the drawing path automatically when clicking within 16 pixels of the start point.
 - export formats: copy coordinates to clipboard as a json array or download as csv.
-- client side only: built with plain css and vanilla javascript. no external libraries, works offline. the one thing it asks the network for is the two google fonts (space grotesk, share tech mono); without a connection the system fonts are used and nothing else changes.
+- client side only: built with plain css and vanilla javascript. no external libraries and no requests to other sites, works offline. the two fonts (space grotesk, share tech mono) are in `fonts/` with their open font licenses.
 
 ## how to run
 
-open index.html in any modern web browser. no setup or local server needed.
+download the repository and open index.html in any modern web browser. no setup or local server needed.
 
-the coordinate helpers have a small node test: `node --test test/`.
+the coordinate helpers have a small node test: `node --test test/*.test.js`. github runs it on every push.
 
 ## кратко на русском
 
-веб-инструмент для разметки трещин, битых пикселей и дефектов матрицы. обводишь повреждение мышкой, получаешь контур в реальных пикселях своего экрана и сохраняешь его в json или csv. работает без установки и без интернета, если скачать страницу.
+веб-инструмент для разметки трещин, битых пикселей и дефектов матрицы. обводишь повреждение мышкой, получаешь контур в реальных пикселях своего экрана и сохраняешь его в json или csv. работает без установки и без интернета, если скачать репозиторий.
